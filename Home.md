@@ -46,7 +46,7 @@ Table of contents
         </li>
         <li>
           <a href="javascript:void(0);">
-            Core Gameplay Mechanics
+            Core Game-play Mechanics
           </a>
         </li>
         <li>
@@ -55,5 +55,74 @@ Table of contents
           </a>
         </li>
       </ul>
+  </li>
+ <li>
+    <a href="javascript:void(0);">
+      Story and Game-play
+    </a>
+      <ul>
+        <li>
+          <a href="javascript:void(0);">
+            Story
+          </a>
+        </li>
+        <li>
+          <a href="javascript:void(0);">
+            Core Game-play
+          </a>
+        </li>
+        <li>
+          <a href="javascript:void(0);">
+            Meta-Games
+          </a>
+        </li>
+      </ul>
+  </li>
+ <li>
+    <a href="javascript:void(0);">
+      User Interface / Screens
+    </a>
+      <ul>
+        <li>
+          <a href="javascript:void(0);">
+            Main Menu
+          </a>
+        </li>
+        <li>
+          <a href="javascript:void(0);">
+            Game-play Screen
+          </a>
+        </li>
+        <li>
+          <a href="javascript:void(0);">
+            Game Over Screen
+          </a>
+        </li>
+      </ul>
+  </li>
+  <li>
+    <a href="javascript:void(0);">
+      Levels
+    </a>
+  </li>
+  <li>
+    <a href="javascript:void(0);">
+      Game design tools
+    </a>
+  </li>
+  <li>
+    <a href="javascript:void(0);">
+      First time experience
+    </a>
+  </li>
+  <li>
+    <a href="javascript:void(0);">
+      Asset List
+    </a>
+  </li>
+  <li>
+    <a href="javascript:void(0);">
+      Associated List
+    </a>
   </li>
 </ul>

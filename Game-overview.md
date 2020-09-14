@@ -1,7 +1,7 @@
 <h1 align="center">
   Game Overview
 </h1>
-
+<br/>
 <strong>Theme / Setting / Genre</strong>
 <br/>
 Some examples of the genre:
@@ -40,8 +40,12 @@ Difference with the other games:
     Randomizers: The sequence in which the letters appears.
   </li>
 </ul>
-
-
-
-
-
+<br/>
+<h3>
+  Server / Online Mechanics
+</h3>
+<ul>
+  <li>
+    Leader Board
+  </li>
+</ul>
